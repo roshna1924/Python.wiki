@@ -1,6 +1,7 @@
 #                                          Python ICP-1
 
 Name: Roshna Toke
+
 Student ID: 16293711
 
 ### 1. In the first case, we are removing the first two characters of a string and printing a string in reverse format.
