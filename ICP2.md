@@ -13,6 +13,6 @@ Student ID: 16293711
 
 ![2](https://github.com/roshna1924/Python/blob/master/ICP2/Documentation/2.png)
 
-3. Here we are writing code to count words frequency in each line of a file.
+### 3. Here we are writing code to count words frequency in each line of a file.
 
 ![3](https://github.com/roshna1924/Python/blob/master/ICP2/Documentation/3.png)
