@@ -36,7 +36,7 @@ Class Id: 50
 
 ### 3. In the third case, we are using Numpy and creating a vector of size 20 and performing the following functions:
    
-   --> Then reshape the array to 4by 5
+   --> Then reshape the array to 4 by 5
 
    --> Then replace the max in each row by 0(axis=1)
 
