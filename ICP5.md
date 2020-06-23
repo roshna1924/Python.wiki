@@ -9,9 +9,10 @@ Class ID - 50
 
 ![1](https://github.com/roshna1924/Python/blob/master/ICP5/Documentation/1.png)
 
+### After removing outlinear data.
+
 ![2](https://github.com/roshna1924/Python/blob/master/ICP5/Documentation/2.png)
 
-### After removing outlinear data.
 
 ### 2. Here we are Creating Multiple Regression for the “wine quality” dataset.
 
