@@ -7,4 +7,4 @@ Class ID - 50
 
 ### Before removing outlinear data.
 
-![1](https://github.com/roshna1924/Python/blob/master/ICP6/Documentation/count.png)
+![1](https://github.com/roshna1924/Python/blob/master/ICP6/Documentation/count.jpg)
