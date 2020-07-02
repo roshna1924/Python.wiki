@@ -15,7 +15,7 @@ Class ID - 50
 
   d. Created a sequential model.
 
-  e. Added a hidden layer with **(neurons = 20)** with activation='relu', and activation='sigmoid' for the output layer.
+  e. In hyperparameter, added a hidden layer with **(neurons = 20)** with activation='relu', and activation='sigmoid' for the output layer.
 
   f. Checked the accuracy score in its summary report, which is **72%.**
 
