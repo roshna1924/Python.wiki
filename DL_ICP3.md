@@ -10,7 +10,7 @@ Class ID: 50
 
 ### 2.	Add embedding layer to the model, did you experience any improvement?
 
-Note: We can see that accuracy has been increased after embedding.
+Note: We can see that **accuracy has been increased** after embedding.
 
 ![1](https://github.com/roshna1924/Python/blob/master/DL_ICP3/Documentation/Task2/2.png)
 
