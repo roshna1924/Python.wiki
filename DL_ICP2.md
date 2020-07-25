@@ -30,6 +30,6 @@ Class ID: 50
 
 ### 4.	Run the same code without scaling the images, how the accuracy changes?
 
-![1](https://github.com/roshna1924/Python/blob/master/DL_ICP2/Documentation/Task%204/1.png)
+![1](https://github.com/roshna1924/Python/blob/master/DL_ICP2/Documentation/Bonus/1.png)
 
-![2](https://github.com/roshna1924/Python/blob/master/DL_ICP2/Documentation/Task%204/2.png)
+![2](https://github.com/roshna1924/Python/blob/master/DL_ICP2/Documentation/Bonus/2.png)
