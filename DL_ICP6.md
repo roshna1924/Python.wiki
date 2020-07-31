@@ -16,7 +16,7 @@ Class Id: 50
 
 ![1](https://github.com/roshna1924/Python/blob/master/DL_ICP6/Documentation/o1.png)
 
-### Bonus:
+### Bonus: Visualize the compressed version of the input data in the middle layer
 
 ![1](https://github.com/roshna1924/Python/blob/master/DL_ICP6/Documentation/4.png)
 
